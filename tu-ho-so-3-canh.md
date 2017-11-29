@@ -32,7 +32,7 @@ Giá	Liên hệ 0982770404
 
 Tủ hồ sơ 3 cánh là sản phẩm của công ty cổ phần thiết bị vật tư ngân hàng và an toàn kho quỹ Việt Nam sản xuất. Là dòng tủ chuyên dụng cho các văn phòng làm việc, sản phẩm được sản xuất theo tiêu chuẩn quốc tế ISO 9001: 2008.
 
- Chi tiết sản phẩm
+## Chi tiết sản phẩm
 
 Tủ hồ sơ 3 cánh được làm bằng những tấm tôn dày hoặc sắt, mặt ngoài tủ sơn màu ghi sáng, màu sắc trang nhã phù hợp với văn phòng làm việc và dễ kết hợp với các đồ nội thất bên trong, tủ có đường vân sắc nét. Bên cạnh đó, tủ cũng được thiết kế góc cạnh dứt khoát mà thanh gọn, với tay nắm vừa tầm giúp dễ dàng trong quá trình sử dụng.
 
