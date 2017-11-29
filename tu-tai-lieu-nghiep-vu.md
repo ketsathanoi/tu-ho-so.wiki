@@ -2,6 +2,12 @@
 
 Model [tủ tài liệu nghiệp vụ](https://ketsathanoi.com/chi-tiet/tu-tai-lieu-nghiep-vu)
 
+-- xem thêm các sản phẩm tương tự
+
+* [Tủ Sắt HNTQA Treo Quần Áo](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-sat-treo-quan-ao)
+* [Tủ hồ sơ 3 cánh](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-3-canh)
+* [tu ho so k4-g](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-k4-g)
+
 Trọng lượng	80kg
 
 Kích thước ngoài	1920 * 1000 * 405
