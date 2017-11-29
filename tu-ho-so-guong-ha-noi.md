@@ -30,6 +30,12 @@ Bên ngoài của Tủ hồ sơ gương hà nội sơn màu sáng, đường né
 
 Khóa được thiết kế chắc chắn và thanh lịch, được thiết kế để thích ứng với điều kiện môi trường của Việt Nam. Bản lề bên ngoài thể hiện sự sang trọng chuyên nghiệp của tủ. Các tủ được thiết kế theo nhiều cách khác nhau để tạo thuận lợi cho việc di chuyển tủ trong văn phòng. Các đường cong đẹp là vẻ đẹp của toàn bộ văn phòng, tủ có độ bền tốt dưới sự bảo hành lâu dài, đảm bảo sự tin tưởng và sự hài lòng của tất cả khách hàng.
 
+![tủ hồ sơ gương](https://ketsathanoi.com/public/source/tu-ho-so/tu-ho-so-guong/tu%20ho%20so%20guong%203.jpg)
+
+![tủ hồ sơ gương](https://ketsathanoi.com/public/source/tu-ho-so/tu-ho-so-guong/tu%20ho%20so%20guong%201.jpg)
+
+![tủ hồ sơ gương](https://ketsathanoi.com/public/source/tu-ho-so/tu-ho-so-guong/tu%20ho%20so%20guong%202.jpg)
+
 ## Chính sách bán hàng 
 
 –  Cam kết sản phẩm chính hãng và mới 100%
