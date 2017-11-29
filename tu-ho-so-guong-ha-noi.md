@@ -2,6 +2,14 @@
 
 Model [tủ hồ sơ gương](https://ketsathanoi.com/chi-tiet/tu-ho-so-guong-ha-noi)
 
+-- Xem thêm các dòng sản phẩm tương tự
+
+* [tủ hồ sơ hà nội](https://github.com/ketsathanoi/tu-ho-so/wiki)
+* [tủ hồ sơ gương hà nội](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-guong-ha-noi)
+* [tủ hồ sơ lưới](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-luoi)
+* [Tủ hồ sơ hn 02 cánh móc áo](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-2-canh-moc-ao)
+* [Tủ hồ sơ HN 2 cánh 8 ngăn](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-2-canh-8-ngan)
+
 Kích thước ngoài	1925 * 1005 * 480
 
 Kích thước sử dụng	1355 * 500 * 430
