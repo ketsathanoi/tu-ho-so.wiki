@@ -40,7 +40,10 @@ Khóa của Tủ hồ sơ HNK5 được thiết kế chắc chắn và thanh l�
 
 Tủ hồ sơ HNK5 được thiết kế theo nhiều cách khác nhau để tạo thuận lợi cho việc di chuyển tủ trong văn phòng. Các đường cong đẹp là vẻ đẹp của toàn bộ văn phòng, tủ có độ bền tốt dưới sự bảo hành lâu dài, đảm bảo sự tin tưởng và sự hài lòng của tất cả khách hàng.
 
-
+![tủ hồ sơ hnk5](https://ketsathanoi.com/public/source/tu-ho-so/k5/tu%20ho%20so%20k5%202.jpg)
+![tủ hồ sơ hnk5](https://ketsathanoi.com/public/source/tu-ho-so/k5/tu%20ho%20so%20k5%201.jpg)
+![tủ hồ sơ hnk5](https://ketsathanoi.com/public/source/tu-ho-so/k5/tu%20ho%20so%20k5%203.jpg)
+![tủ hồ sơ hnk5](https://ketsathanoi.com/public/source/tu-ho-so/k5/tu%20ho%20so%20k5.jpg)
 
 ## Chính sách bán hàng 
 
