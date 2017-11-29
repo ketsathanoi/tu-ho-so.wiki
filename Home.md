@@ -1,6 +1,6 @@
 Ngoài các dòng tủ hồ sơ thông thường, két sắt hà nội xin trân trọng giới thiệu đến quý khách hàng dòng sản phẩm tủ đựng hồ sơ với nhiều mẫu mã đa dạng, đẹp mắt, thiết kế tinh xảo làm bằng nhiều chất liệu như thép nguyên tấm ngoại nhập chống cháy chống trầy, chống xước… đa kích thước phù hợp với nhiều không gian và mục đích sử dụng của bạn, khiến cho văn phòng trở nên gọn gàng, sang trọng hơn.
 
-Một chiếc tủ hồ sơ văn phòng cao cấp sẽ là giải pháp tối ưu giúp căn phòng bạn trở nên ngăn nắp.
+Một chiếc [tủ hồ sơ](https://ketsathanoi.com/san-pham/tu-ho-so) văn phòng cao cấp sẽ là giải pháp tối ưu giúp căn phòng bạn trở nên ngăn nắp.
  
 Hãy đến với chúng tôi, két sắt hà nội để lựa chọn cho mình sản phẩm tủ hồ sơ  thích hợp nhất. 
 
@@ -21,3 +21,5 @@ Mọi thắc mắc về sản phẩm hoặc cần tư vấn về két an toàn c
 Hotline: 0982770404
 
 Đặt câu hỏi trực tiếp cho showroom két sắt hà nội tại: [tủ hồ sơ hà nội](https://www.facebook.com/pg/Tủ-hồ-sơ-hà-nội-1693993710671519/)
+
+Website: [két sắt hà nội](https://ketsathanoi.com)
