@@ -2,6 +2,12 @@
 
 Model	[Tủ hồ sơ HNK5](https://ketsathanoi.com/chi-tiet/tu-ho-so-hnk5)
 
+Xem thêm các sản phẩm cùng loại
+
+* [Tủ hồ sơ HNK5](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-hnk5)
+* [Tủ hồ sơ Công an HNK4](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-cong-an-hnk4)
+
+
 Trọng lượng	70-80Kg
 
 Kích thước ngoài	1835 * 1500 * 405
