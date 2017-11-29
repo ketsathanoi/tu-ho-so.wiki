@@ -2,6 +2,14 @@
 
 Model	[Tủ hồ sơ HN 2 cánh 8 ngăn](https://ketsathanoi.com/chi-tiet/tu-ho-so-hn-2-canh-8-ngan)
 
+-- Xem thêm các dòng sản phẩm tương tự
+
+* [tủ hồ sơ hà nội](https://github.com/ketsathanoi/tu-ho-so/wiki)
+* [tủ hồ sơ gương hà nội](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-guong-ha-noi)
+* [tủ hồ sơ lưới](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-luoi)
+* [Tủ hồ sơ hn 02 cánh móc áo](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-2-canh-moc-ao)
+* [Tủ hồ sơ HN 2 cánh 8 ngăn](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-2-canh-8-ngan)
+
 Trọng lượng	150 ± 10kg
 
 Kích thước ngoài	1925 * 1005 * 48
