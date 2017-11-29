@@ -2,6 +2,13 @@
 
 Model	[Tủ đựng CMTND HN01](https://ketsathanoi.com/chi-tiet/tu-dung-cmtnd-hn01)
 
+-- xem thêm các sản phẩm cùng loại
+
+* [Tủ hồ sơ 4 cánh 8 ngăn](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-so-ho-4-canh-8-ngan)
+* [Tủ hồ sơ HN 6 cánh 6 ngăn](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-6-canh-6-ngan)
+* [Tủ đựng cmt](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-dung-cmt)
+* [Tủ hồ sơ HNK4-G1](https://github.com/ketsathanoi/tu-ho-so/wiki/tu-ho-so-K4-g1)
+
 Trọng lượng	
 
 Kích thước ngoài	520 * 650 * 1402
